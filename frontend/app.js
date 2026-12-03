@@ -1,5 +1,6 @@
-const SERVER = "http://localhost:3000";
 const API = `${SERVER}/api/items`;
+const SERVER = "https://simple-crud-app-kvly.onrender.com";
+
 
 const form = document.getElementById("form");
 const typeEl = document.getElementById("type");
