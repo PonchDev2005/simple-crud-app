@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasks, Video և Գրքեր</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 32px 16px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { margin: 0 0 20px; font-size: 24px; }
+    .box {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    form { display: grid; grid-template-columns: 140px 1fr; gap: 10px; }
+    .full { grid-column: 1 / -1; }
+    input, select, button {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 14px;
+    }
+    button { background: #2563eb; border-color: #2563eb; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    .btn-edit { background: #334155; border-color: #475569; }
+    .btn-del { background: #dc2626; border-color: #dc2626; }
+    .item { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #334155;
+      color: #93c5fd;
+      font-size: 12px;
+      margin-right: 8px;
+    }
+    .links { margin-top: 8px; display: flex; gap: 12px; font-size: 13px; }
+    .links a { color: #60a5fa; text-decoration: none; }
+    .btns { display: flex; gap: 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Tasks, Վիդեո և Գրքեր</h1>
+
+    <form id="form" class="box">
+      <select id="type">
+        <option value="task">Task</option>
+        <option value="video">Video</option>
+        <option value="book">Գիրք</option>
+      </select>
+      <input type="text" id="title" placeholder="Վերնագիր..." required />
+      <input type="file" id="file" class="full" accept="video/*,.pdf,.epub,.doc,.docx" />
+      <input type="text" id="url" class="full" placeholder="Հղում (պարտադիր չէ)" />
+      <button type="submit" class="full">Ավելացնել</button>
+    </form>
+
+    <div id="list"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
