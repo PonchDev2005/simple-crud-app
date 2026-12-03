@@ -1,5 +1,5 @@
-const API = `${SERVER}/api/items`;
 const SERVER = "https://simple-crud-app-kvly.onrender.com";
+const API = `${SERVER}/api/items`;
 
 
 const form = document.getElementById("form");
